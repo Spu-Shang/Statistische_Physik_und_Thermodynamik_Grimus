@@ -6,13 +6,13 @@ Anwendungen*, 2., überarbeitete Auflage, De Gruyter Studium, Berlin/Boston 2015
 Aufgaben stehen am Ende des jeweiligen Kapitels, Lösungen im Anhang ab S. 223.
 
 Kapitel:
-1 Grundlagen der Statistischen Physik (Aufgaben 1.7)
-2 Thermodynamik (2.7)
-3 Thermodynamik idealer und realer Gase (3.9)
-4 Methoden der Statistischen Physik (4.5)
-5 Systeme von Teilchen ohne Wechselwirkung (5.18)
-6 Systeme von Teilchen mit Wechselwirkung (6.7)
-7 Annäherung an das Gleichgewicht (7.5)
+1 Grundlagen der Statistischen Physik (Buchkapitel - Übungsaufgaben 1.7)
+2 Thermodynamik (Buchkapitel - Übungsaufgaben 2.7)
+3 Thermodynamik idealer und realer Gase (Buchkapitel - Übungsaufgaben 3.9)
+4 Methoden der Statistischen Physik (Buchkapitel - Übungsaufgaben 4.5)
+5 Systeme von Teilchen ohne Wechselwirkung (Buchkapitel - Übungsaufgaben 5.18)
+6 Systeme von Teilchen mit Wechselwirkung (Buchkapitel - Übungsaufgaben 6.7)
+7 Annäherung an das Gleichgewicht (Buchkapitel - Übungsaufgaben 7.5)
 
 ## Person
 Physikstudium abgeschlossen, danach Fraunhofer (Optimierung, Robustheit,
