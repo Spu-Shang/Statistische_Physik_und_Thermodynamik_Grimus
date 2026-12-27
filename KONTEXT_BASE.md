@@ -63,8 +63,44 @@ quelle: Grimus, Kap. 1.7, Aufgabe 3, S. 26
 level: graduate
 status: offen | bearbeitet | gelöst
 bearbeitet: 2026-10-31
+modell: <anbieter>/<modell-id>
 tools: [Stift, Papier, Julia]
+---
+
+Frontmatter der Lösung (zusätzlich `fassung` und ggf. `vorgaenger`):
+
+---
+id: 1-3
+kapitel: 1
+topic: <Stichwort>
+quelle: Grimus, Kap. 1.7, Aufgabe 3, S. 26
+level: graduate
+status: gelöst
+bearbeitet: 2026-10-31
+modell: venice/deepseek-v4.1-flash-uncensored
+fassung: 1
+vorgaenger: —
+tools: [Stift, Papier]
 ---
 
 ## Buchlösung
 Vorhanden (S. 223 ff.). Erst nach eigenem Versuch heranziehen.
+
+## Provenienz
+Jede Lösung trägt das antwortende Modell im Frontmatter, damit der Weg
+nachvollziehbar bleibt. Schreibweise `<anbieter>/<modell-id>`, keine
+Anzeigenamen.
+
+- Pflicht in `solutions/…`, in `problems/…` nur wenn die Aufgabe selbst
+  modellgeneriert ist.
+- Gesetzt wird das Feld in dem Turn, in dem der Text entsteht. Nach einem
+  Modellwechsel in derselben Sitzung ist es für ältere Turns nicht mehr
+  verlässlich rekonstruierbar — dann `unbekannt`, nicht raten.
+- Werkzeuge (Rechen-, Bild-, Video-, Suchwerkzeuge) gehören in `tools`,
+  nicht in `modell`.
+- Wird eine Lösung überarbeitet, bleibt die Vorgängerfassung liegen; die
+  neue Fassung erhöht `fassung` und verweist per `vorgaenger` auf die alte.
+- Anhänge, die nicht zur Aufgabenstellung gehören, werden im Text als
+  Erweiterung markiert und im Kopf als solche benannt.
+- Agent-Identität und Modell sind nicht dasselbe: „Venice" ist die Plattform,
+  `modell` benennt das gerechnete Modell.
